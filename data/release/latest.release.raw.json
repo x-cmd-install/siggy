@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5257346,
       "digest": "sha256:70cbb6764d12f5412dd71f3403ad304dc7c22b11e7d83448edd8e5ec0be3b9f7",
-      "download_count": 5,
+      "download_count": 12,
       "created_at": "2026-11-28T14:59:08Z",
       "updated_at": "2026-11-28T14:59:09Z",
       "browser_download_url": "https://github.com/johnsideserf/siggy/releases/download/v1.15.1/siggy-v1.15.1-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5451421,
       "digest": "sha256:cc728e813d8b73fdb10c867fdfafce2dede66973f0af02ed746b0407bfe5758a",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-28T14:59:08Z",
       "updated_at": "2026-11-28T14:59:09Z",
       "browser_download_url": "https://github.com/johnsideserf/siggy/releases/download/v1.15.1/siggy-v1.15.1-x86_64-apple-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4782636,
       "digest": "sha256:c60585dc2b68f86d9dab6e839b2599bf995fd2d2dc6dce0322455361aac7cf87",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-28T14:59:08Z",
       "updated_at": "2026-11-28T14:59:09Z",
       "browser_download_url": "https://github.com/johnsideserf/siggy/releases/download/v1.15.1/siggy-v1.15.1-x86_64-pc-windows-msvc.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7009976,
       "digest": "sha256:f50c62b86f1efedc149d895e03a5cfd86523abf2ef65d83215565a7322170300",
-      "download_count": 10,
+      "download_count": 24,
       "created_at": "2026-11-28T14:59:08Z",
       "updated_at": "2026-11-28T14:59:09Z",
       "browser_download_url": "https://github.com/johnsideserf/siggy/releases/download/v1.15.1/siggy-v1.15.1-x86_64-unknown-linux-gnu.tar.gz"

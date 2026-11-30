@@ -2,8 +2,8 @@
   srcname: siggy-bin
   binname: siggy-bin
   visiblename: siggy-bin
-  version: 1.15.0
-  origversion: 1.15.0-1
+  version: 1.15.1
+  origversion: 1.15.1-1
   status: unique
   summary: Terminal-based Signal messenger client with vim keybindings
   maintainers:

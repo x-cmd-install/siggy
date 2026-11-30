@@ -14,13 +14,13 @@ x install siggy
 
 ## Code insight
 
-Total: **46,979** lines of code across **120** files in the top 5 languages.
+Total: **47,040** lines of code across **122** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 45,623 | 2,681 | 4,334 | 107 |
+| Rust | 45,666 | 2,672 | 4,345 | 108 |
 | Css | 643 | 106 | 125 | 1 |
-| Sh | 314 | 100 | 56 | 5 |
+| Sh | 332 | 121 | 61 | 6 |
 | Toml | 170 | 66 | 28 | 5 |
 | JavaScript | 125 | 16 | 14 | 2 |
 
@@ -38,22 +38,22 @@ Total: **46,979** lines of code across **120** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 197 · **Forks**: 16 · **Open issues**: 241 · **Contributors**: 8
+- **Stars**: 197 · **Forks**: 16 · **Open issues**: 245 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 495 · **Open PRs**: 4 · **Closed issues**: 231 · **Open issues**: 10 · **Commits**: 630
+- **Releases**: 45 · **Merged PRs**: 498 · **Open PRs**: 4 · **Closed issues**: 232 · **Open issues**: 13 · **Commits**: 633
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 25 | 1 | 8 | 2 | 23 |
-| last60d | 2026-09-30 | 1 | 35 | 1 | 9 | 2 | 34 |
-| 90d | 2026-08-31 | 2 | 49 | 3 | 12 | 3 | 42 |
-| last180d | 2026-06-02 | 12 | 210 | 4 | 61 | 10 | 210 |
-| 360d | 2025-12-04 | 45 | 495 | 4 | 231 | 10 | 612 |
-| last720d | 2024-12-09 | 45 | 495 | 4 | 231 | 10 | 630 |
+| 30d | 2026-10-31 | 1 | 26 | 1 | 9 | 5 | 26 |
+| last60d | 2026-10-01 | 1 | 38 | 1 | 10 | 5 | 37 |
+| 90d | 2026-09-01 | 2 | 52 | 3 | 13 | 6 | 45 |
+| last180d | 2026-06-03 | 12 | 213 | 4 | 62 | 13 | 213 |
+| 360d | 2025-12-05 | 45 | 498 | 4 | 232 | 13 | 615 |
+| last720d | 2024-12-10 | 45 | 498 | 4 | 232 | 13 | 633 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for siggy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T05:57:01Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T06:36:02Z._

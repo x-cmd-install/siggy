@@ -33,27 +33,27 @@ Total: **51,305** lines of code across **126** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.16.1` (2026-12-01)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-05
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 198 · **Forks**: 16 · **Open issues**: 256 · **Contributors**: 10
+- **Stars**: 199 · **Forks**: 17 · **Open issues**: 264 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 517 · **Open PRs**: 1 · **Closed issues**: 244 · **Open issues**: 12 · **Commits**: 651
+- **Releases**: 47 · **Merged PRs**: 520 · **Open PRs**: 8 · **Closed issues**: 244 · **Open issues**: 20 · **Commits**: 654
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 44 | 0 | 20 | 4 | 44 |
-| last60d | 2026-10-06 | 3 | 55 | 0 | 22 | 4 | 55 |
-| 90d | 2026-09-06 | 3 | 63 | 0 | 22 | 4 | 63 |
-| last180d | 2026-06-08 | 14 | 231 | 1 | 74 | 12 | 231 |
-| 360d | 2025-12-10 | 47 | 517 | 1 | 244 | 12 | 633 |
-| last720d | 2024-12-15 | 47 | 517 | 1 | 244 | 12 | 651 |
+| 30d | 2026-11-06 | 3 | 47 | 7 | 19 | 12 | 0 |
+| last60d | 2026-10-07 | 3 | 58 | 7 | 22 | 12 | 0 |
+| 90d | 2026-09-07 | 3 | 66 | 7 | 22 | 12 | 0 |
+| last180d | 2026-06-09 | 14 | 234 | 8 | 73 | 20 | 0 |
+| 360d | 2025-12-11 | 47 | 520 | 8 | 244 | 20 | 0 |
+| last720d | 2024-12-16 | 47 | 520 | 8 | 244 | 20 | 654 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for siggy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T06:22:21Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T06:07:38Z._

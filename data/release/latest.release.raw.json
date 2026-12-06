@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6956739,
       "digest": "sha256:bbef780ff300c007a72c980103cf996d14b203fe4cfe61e39ff870d771b0ae53",
-      "download_count": 47,
+      "download_count": 56,
       "created_at": "2026-12-01T19:26:07Z",
       "updated_at": "2026-12-01T19:26:08Z",
       "browser_download_url": "https://github.com/johnsideserf/siggy/releases/download/v1.16.1/siggy-v1.16.1-x86_64-unknown-linux-gnu.tar.gz"

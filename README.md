@@ -38,22 +38,22 @@ Total: **51,305** lines of code across **126** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 199 · **Forks**: 17 · **Open issues**: 264 · **Contributors**: 10
+- **Stars**: 200 · **Forks**: 17 · **Open issues**: 265 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 520 · **Open PRs**: 8 · **Closed issues**: 244 · **Open issues**: 20 · **Commits**: 654
+- **Releases**: 47 · **Merged PRs**: 520 · **Open PRs**: 9 · **Closed issues**: 244 · **Open issues**: 21 · **Commits**: 654
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 47 | 7 | 19 | 12 | 0 |
-| last60d | 2026-10-07 | 3 | 58 | 7 | 22 | 12 | 0 |
-| 90d | 2026-09-07 | 3 | 66 | 7 | 22 | 12 | 0 |
-| last180d | 2026-06-09 | 14 | 234 | 8 | 73 | 20 | 0 |
-| 360d | 2025-12-11 | 47 | 520 | 8 | 244 | 20 | 0 |
-| last720d | 2024-12-16 | 47 | 520 | 8 | 244 | 20 | 654 |
+| 30d | 2026-11-07 | 3 | 45 | 8 | 19 | 13 | 45 |
+| last60d | 2026-10-08 | 3 | 58 | 8 | 22 | 13 | 55 |
+| 90d | 2026-09-08 | 3 | 66 | 8 | 22 | 13 | 63 |
+| last180d | 2026-06-10 | 14 | 216 | 9 | 48 | 21 | 214 |
+| 360d | 2025-12-12 | 47 | 520 | 9 | 244 | 21 | 636 |
+| last720d | 2024-12-17 | 47 | 520 | 9 | 244 | 21 | 654 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for siggy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T06:07:38Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T06:37:02Z._

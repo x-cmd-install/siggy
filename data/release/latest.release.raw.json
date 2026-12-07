@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5259590,
       "digest": "sha256:c752306020bde314244a9ca8076f13520194f12a180e42262700902a6d555739",
-      "download_count": 25,
+      "download_count": 26,
       "created_at": "2026-12-01T19:26:07Z",
       "updated_at": "2026-12-01T19:26:08Z",
       "browser_download_url": "https://github.com/johnsideserf/siggy/releases/download/v1.16.1/siggy-v1.16.1-aarch64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6956739,
       "digest": "sha256:bbef780ff300c007a72c980103cf996d14b203fe4cfe61e39ff870d771b0ae53",
-      "download_count": 56,
+      "download_count": 65,
       "created_at": "2026-12-01T19:26:07Z",
       "updated_at": "2026-12-01T19:26:08Z",
       "browser_download_url": "https://github.com/johnsideserf/siggy/releases/download/v1.16.1/siggy-v1.16.1-x86_64-unknown-linux-gnu.tar.gz"

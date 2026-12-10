@@ -48,12 +48,12 @@ Total: **51,305** lines of code across **126** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 45 | 8 | 19 | 14 | 45 |
-| last60d | 2026-10-10 | 3 | 55 | 8 | 21 | 14 | 55 |
-| 90d | 2026-09-10 | 3 | 66 | 8 | 22 | 14 | 63 |
-| last180d | 2026-06-12 | 13 | 215 | 9 | 48 | 22 | 214 |
-| 360d | 2025-12-14 | 47 | 520 | 9 | 244 | 22 | 636 |
-| last720d | 2024-12-19 | 47 | 520 | 9 | 244 | 22 | 654 |
+| 30d | 2026-11-10 | 3 | 45 | 8 | 19 | 14 | 45 |
+| last60d | 2026-10-11 | 3 | 55 | 8 | 21 | 14 | 55 |
+| 90d | 2026-09-11 | 3 | 66 | 8 | 22 | 14 | 63 |
+| last180d | 2026-06-13 | 13 | 214 | 9 | 48 | 22 | 214 |
+| 360d | 2025-12-15 | 47 | 520 | 9 | 244 | 22 | 636 |
+| last720d | 2024-12-20 | 47 | 520 | 9 | 244 | 22 | 654 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for siggy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T10:02:58Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T13:19:27Z._

@@ -14,15 +14,15 @@ x install siggy
 
 ## Code insight
 
-Total: **51,305** lines of code across **126** files in the top 5 languages.
+Total: **52,077** lines of code across **127** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 49,895 | 2,882 | 4,778 | 111 |
-| Css | 643 | 106 | 125 | 1 |
-| Sh | 363 | 151 | 66 | 7 |
+| Rust | 50,306 | 2,906 | 4,826 | 111 |
+| Css | 820 | 87 | 144 | 1 |
+| Sh | 397 | 171 | 73 | 8 |
+| JavaScript | 266 | 26 | 30 | 2 |
 | Toml | 175 | 75 | 30 | 5 |
-| JavaScript | 125 | 16 | 14 | 2 |
 
 ## Source
 
@@ -32,37 +32,37 @@ Total: **51,305** lines of code across **126** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.16.1` (2026-12-01)
-- **Last commit**: 2026-12-05
+- **Latest**: `v1.17.0` (2026-12-10)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 201 · **Forks**: 17 · **Open issues**: 266 · **Contributors**: 10
+- **Stars**: 201 · **Forks**: 17 · **Open issues**: 266 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 520 · **Open PRs**: 9 · **Closed issues**: 244 · **Open issues**: 22 · **Commits**: 654
+- **Releases**: 48 · **Merged PRs**: 531 · **Open PRs**: 6 · **Closed issues**: 249 · **Open issues**: 17 · **Commits**: 665
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 45 | 8 | 19 | 14 | 45 |
-| last60d | 2026-10-11 | 3 | 55 | 8 | 21 | 14 | 55 |
-| 90d | 2026-09-11 | 3 | 66 | 8 | 22 | 14 | 63 |
-| last180d | 2026-06-13 | 13 | 214 | 9 | 48 | 22 | 214 |
-| 360d | 2025-12-15 | 47 | 520 | 9 | 244 | 22 | 636 |
-| last720d | 2024-12-20 | 47 | 520 | 9 | 244 | 22 | 654 |
+| 30d | 2026-11-11 | 4 | 56 | 5 | 24 | 9 | 56 |
+| last60d | 2026-10-12 | 4 | 66 | 5 | 26 | 9 | 66 |
+| 90d | 2026-09-12 | 4 | 74 | 5 | 27 | 9 | 74 |
+| last180d | 2026-06-14 | 14 | 225 | 6 | 53 | 17 | 225 |
+| 360d | 2025-12-16 | 48 | 531 | 6 | 249 | 17 | 647 |
+| last720d | 2024-12-21 | 48 | 531 | 6 | 249 | 17 | 665 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [siggy-v1.16.1-aarch64-apple-darwin.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.16.1/siggy-v1.16.1-aarch64-apple-darwin.tar.gz) | 5.0 MiB | `native/darwin/arm64` |
-| [siggy-v1.16.1-x86_64-apple-darwin.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.16.1/siggy-v1.16.1-x86_64-apple-darwin.tar.gz) | 5.3 MiB | `native/darwin/x64` |
-| [siggy-v1.16.1-x86_64-pc-windows-msvc.zip](https://github.com/johnsideserf/siggy/releases/download/v1.16.1/siggy-v1.16.1-x86_64-pc-windows-msvc.zip) | 4.6 MiB | `native/win/x64` |
-| [siggy-v1.16.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.16.1/siggy-v1.16.1-x86_64-unknown-linux-gnu.tar.gz) | 6.6 MiB | `native/linux/x64/glibc` |
+| [siggy-v1.17.0-aarch64-apple-darwin.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.17.0/siggy-v1.17.0-aarch64-apple-darwin.tar.gz) | 5.2 MiB | `native/darwin/arm64` |
+| [siggy-v1.17.0-x86_64-apple-darwin.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.17.0/siggy-v1.17.0-x86_64-apple-darwin.tar.gz) | 5.3 MiB | `native/darwin/x64` |
+| [siggy-v1.17.0-x86_64-pc-windows-msvc.zip](https://github.com/johnsideserf/siggy/releases/download/v1.17.0/siggy-v1.17.0-x86_64-pc-windows-msvc.zip) | 4.8 MiB | `native/win/x64` |
+| [siggy-v1.17.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.17.0/siggy-v1.17.0-x86_64-unknown-linux-gnu.tar.gz) | 6.8 MiB | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for siggy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T13:19:27Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:56:40Z._

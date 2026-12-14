@@ -38,7 +38,7 @@ Total: **52,101** lines of code across **127** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 202 · **Forks**: 17 · **Open issues**: 266 · **Contributors**: 11
+- **Stars**: 203 · **Forks**: 17 · **Open issues**: 266 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **52,101** lines of code across **127** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 4 | 59 | 4 | 24 | 9 | 57 |
-| last60d | 2026-10-14 | 4 | 69 | 4 | 26 | 9 | 66 |
-| 90d | 2026-09-14 | 4 | 77 | 4 | 27 | 9 | 74 |
-| last180d | 2026-06-16 | 14 | 228 | 5 | 52 | 17 | 157 |
-| 360d | 2025-12-18 | 48 | 534 | 5 | 249 | 17 | 650 |
-| last720d | 2024-12-23 | 48 | 534 | 5 | 249 | 17 | 668 |
+| 30d | 2026-11-14 | 4 | 57 | 4 | 24 | 9 | 57 |
+| last60d | 2026-10-15 | 4 | 69 | 4 | 26 | 9 | 66 |
+| 90d | 2026-09-15 | 4 | 77 | 4 | 27 | 9 | 74 |
+| last180d | 2026-06-17 | 14 | 228 | 5 | 52 | 17 | 157 |
+| 360d | 2025-12-19 | 48 | 534 | 5 | 249 | 17 | 650 |
+| last720d | 2024-12-24 | 48 | 534 | 5 | 249 | 17 | 668 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for siggy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:57:37Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:46:40Z._

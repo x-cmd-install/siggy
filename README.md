@@ -14,14 +14,14 @@ x install siggy
 
 ## Code insight
 
-Total: **52,101** lines of code across **127** files in the top 5 languages.
+Total: **53,405** lines of code across **128** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 50,306 | 2,906 | 4,826 | 111 |
-| Css | 820 | 87 | 144 | 1 |
+| Rust | 50,901 | 2,938 | 4,876 | 112 |
+| Css | 1,169 | 144 | 202 | 1 |
+| JavaScript | 626 | 117 | 78 | 2 |
 | Sh | 421 | 176 | 75 | 8 |
-| JavaScript | 266 | 26 | 30 | 2 |
 | Toml | 175 | 75 | 30 | 5 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **52,101** lines of code across **127** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.17.0` (2026-12-10)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-18
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 203 · **Forks**: 17 · **Open issues**: 266 · **Contributors**: 11
+- **Stars**: 204 · **Forks**: 17 · **Open issues**: 267 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 534 · **Open PRs**: 5 · **Closed issues**: 249 · **Open issues**: 17 · **Commits**: 668
+- **Releases**: 48 · **Merged PRs**: 541 · **Open PRs**: 4 · **Closed issues**: 249 · **Open issues**: 18 · **Commits**: 675
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 57 | 4 | 24 | 9 | 57 |
-| last60d | 2026-10-19 | 4 | 66 | 4 | 26 | 9 | 66 |
-| 90d | 2026-09-19 | 4 | 74 | 4 | 27 | 9 | 74 |
-| last180d | 2026-06-21 | 13 | 158 | 5 | 51 | 17 | 157 |
-| 360d | 2025-12-23 | 48 | 534 | 5 | 249 | 17 | 650 |
-| last720d | 2024-12-28 | 48 | 534 | 5 | 249 | 17 | 668 |
+| 30d | 2026-11-19 | 4 | 63 | 4 | 24 | 10 | 64 |
+| last60d | 2026-10-20 | 4 | 72 | 4 | 26 | 10 | 73 |
+| 90d | 2026-09-20 | 4 | 80 | 4 | 27 | 10 | 81 |
+| last180d | 2026-06-22 | 13 | 165 | 4 | 51 | 18 | 164 |
+| 360d | 2025-12-24 | 48 | 541 | 4 | 249 | 18 | 657 |
+| last720d | 2024-12-29 | 48 | 541 | 4 | 249 | 18 | 675 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for siggy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:12:42Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:06:27Z._

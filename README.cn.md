@@ -14,15 +14,15 @@ x install siggy
 
 ## 代码洞察
 
-合计: **55,662** 行代码（覆盖前 5 种语言、共 **129** 个文件）。
+合计: **77,724** 行代码（覆盖前 5 种语言、共 **145** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 53,158 | 2,979 | 5,058 | 113 |
+| Rust | 72,369 | 3,739 | 6,707 | 120 |
+| Python | 2,852 | 76 | 482 | 14 |
 | Css | 1,169 | 144 | 202 | 1 |
 | JavaScript | 626 | 117 | 78 | 2 |
 | Sh | 421 | 176 | 75 | 8 |
-| Toml | 175 | 75 | 30 | 5 |
 
 ## 源代码
 
@@ -32,37 +32,37 @@ x install siggy
 
 ## 发布
 
-- **最新版本**: `v1.17.1` (2026-12-19)
-- **最近提交**: 2026-12-20
+- **最新版本**: `v1.18.0` (2026-12-21)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 204 · **Fork**: 17 · **开放 issue**: 274 · **贡献者**: 11
+- **Star**: 204 · **Fork**: 17 · **开放 issue**: 326 · **贡献者**: 11
 
 ## 累计统计
 
-- **发布数**: 49 · **已合并 PR**: 553 · **开放 PR**: 5 · **已关闭 issue**: 251 · **开放 issue**: 23 · **提交数**: 687
+- **发布数**: 50 · **已合并 PR**: 590 · **开放 PR**: 4 · **已关闭 issue**: 286 · **开放 issue**: 40 · **提交数**: 724
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 5 | 73 | 5 | 26 | 15 | 74 |
-| last60d | 2026-10-22 | 5 | 84 | 5 | 28 | 15 | 82 |
-| 90d | 2026-09-22 | 5 | 92 | 5 | 29 | 15 | 92 |
-| last180d | 2026-06-24 | 14 | 177 | 5 | 53 | 23 | 167 |
-| 360d | 2025-12-26 | 49 | 553 | 5 | 251 | 23 | 669 |
-| last720d | 2024-12-31 | 49 | 553 | 5 | 251 | 23 | 687 |
+| 30d | 2026-11-22 | 6 | 110 | 4 | 60 | 33 | 111 |
+| last60d | 2026-10-23 | 6 | 121 | 4 | 62 | 33 | 119 |
+| 90d | 2026-09-23 | 6 | 129 | 4 | 63 | 33 | 129 |
+| last180d | 2026-06-25 | 15 | 214 | 4 | 88 | 40 | 204 |
+| 360d | 2025-12-27 | 50 | 590 | 4 | 286 | 40 | 706 |
+| last720d | 2025-01-01 | 50 | 590 | 4 | 286 | 40 | 724 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [siggy-v1.17.1-aarch64-apple-darwin.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.17.1/siggy-v1.17.1-aarch64-apple-darwin.tar.gz) | 5.8 MiB | `native/darwin/arm64` |
-| [siggy-v1.17.1-x86_64-apple-darwin.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.17.1/siggy-v1.17.1-x86_64-apple-darwin.tar.gz) | 6.1 MiB | `native/darwin/x64` |
-| [siggy-v1.17.1-x86_64-pc-windows-msvc.zip](https://github.com/johnsideserf/siggy/releases/download/v1.17.1/siggy-v1.17.1-x86_64-pc-windows-msvc.zip) | 5.3 MiB | `native/win/x64` |
-| [siggy-v1.17.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.17.1/siggy-v1.17.1-x86_64-unknown-linux-gnu.tar.gz) | 7.0 MiB | `native/linux/x64/glibc` |
+| [siggy-v1.18.0-aarch64-apple-darwin.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.18.0/siggy-v1.18.0-aarch64-apple-darwin.tar.gz) | 5.9 MiB | `native/darwin/arm64` |
+| [siggy-v1.18.0-x86_64-apple-darwin.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.18.0/siggy-v1.18.0-x86_64-apple-darwin.tar.gz) | 6.3 MiB | `native/darwin/x64` |
+| [siggy-v1.18.0-x86_64-pc-windows-msvc.zip](https://github.com/johnsideserf/siggy/releases/download/v1.18.0/siggy-v1.18.0-x86_64-pc-windows-msvc.zip) | 5.3 MiB | `native/win/x64` |
+| [siggy-v1.18.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/johnsideserf/siggy/releases/download/v1.18.0/siggy-v1.18.0-x86_64-unknown-linux-gnu.tar.gz) | 7.2 MiB | `native/linux/x64/glibc` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ siggy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T04:17:15Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T05:46:00Z._

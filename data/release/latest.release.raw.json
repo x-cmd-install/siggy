@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5596155,
       "digest": "sha256:63193c363d8cc1f3636f97cec835510edcfc197b55d0ee5013925dab3c326a43",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-21T22:19:38Z",
       "updated_at": "2026-12-21T22:19:39Z",
       "browser_download_url": "https://github.com/johnsideserf/siggy/releases/download/v1.18.0/siggy-v1.18.0-x86_64-pc-windows-msvc.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7575110,
       "digest": "sha256:66b941ca752621a7ee336aa8652dc838fc7e9cfdeb10a6c65b0fb5213e7bd0e7",
-      "download_count": 46,
+      "download_count": 53,
       "created_at": "2026-12-21T22:19:38Z",
       "updated_at": "2026-12-21T22:19:39Z",
       "browser_download_url": "https://github.com/johnsideserf/siggy/releases/download/v1.18.0/siggy-v1.18.0-x86_64-unknown-linux-gnu.tar.gz"

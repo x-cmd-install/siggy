@@ -33,27 +33,27 @@ Total: **77,724** lines of code across **145** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.18.0` (2026-12-21)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-26
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 205 · **Forks**: 17 · **Open issues**: 326 · **Contributors**: 11
+- **Stars**: 205 · **Forks**: 18 · **Open issues**: 326 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 590 · **Open PRs**: 4 · **Closed issues**: 286 · **Open issues**: 40 · **Commits**: 724
+- **Releases**: 50 · **Merged PRs**: 594 · **Open PRs**: 5 · **Closed issues**: 286 · **Open issues**: 40 · **Commits**: 728
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 6 | 110 | 4 | 60 | 33 | 111 |
-| last60d | 2026-10-26 | 6 | 118 | 4 | 62 | 33 | 119 |
-| 90d | 2026-09-26 | 6 | 128 | 4 | 63 | 33 | 129 |
-| last180d | 2026-06-28 | 15 | 210 | 4 | 88 | 40 | 204 |
-| 360d | 2025-12-30 | 50 | 590 | 4 | 286 | 40 | 706 |
-| last720d | 2025-01-04 | 50 | 590 | 4 | 286 | 40 | 724 |
+| 30d | 2026-11-27 | 6 | 114 | 5 | 60 | 33 | 115 |
+| last60d | 2026-10-28 | 6 | 122 | 5 | 62 | 33 | 123 |
+| 90d | 2026-09-28 | 6 | 132 | 5 | 63 | 33 | 133 |
+| last180d | 2026-06-30 | 14 | 208 | 5 | 76 | 40 | 208 |
+| 360d | 2026-01-01 | 50 | 594 | 5 | 286 | 40 | 710 |
+| last720d | 2025-01-06 | 50 | 594 | 5 | 286 | 40 | 728 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for siggy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T04:53:11Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T04:38:43Z._

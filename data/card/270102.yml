@@ -1,0 +1,149 @@
+about:
+  description: "Terminal-based Signal messenger client with vim keybindings"
+  license: AGPL-3.0
+  homepage: http://siggy.chat
+  head: cea60c9
+  archived: false
+  latestVersion: "v1.22.1"
+  latestRelease: "v1.22.1"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:03:23Z
+timeline:
+  created: 2026-02-27
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
+  lastPrerelease: 
+popularity:
+  star: 206
+  watcher: 2
+  fork: 19
+  release: 57
+  contributor: 13
+  pullRequest: 721
+  issue: 345
+language:
+  Rust: 4531844
+  Python: 224338
+  Shell: 23246
+  PowerShell: 4385
+  Handlebars: 418
+totalBytes: 4784231
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 10
+    mergedPR: 174
+    openPR: 0
+    closedIssue: 85
+    openIssue: 4
+    commit: 175
+  last60d:
+    since: 2026-11-03
+    release: 13
+    mergedPR: 218
+    openPR: 0
+    closedIssue: 109
+    openIssue: 5
+    commit: 219
+  last90d:
+    since: 2026-10-04
+    release: 13
+    mergedPR: 229
+    openPR: 0
+    closedIssue: 110
+    openIssue: 5
+    commit: 230
+  last180d:
+    since: 2026-07-06
+    release: 19
+    mergedPR: 290
+    openPR: 0
+    closedIssue: 123
+    openIssue: 11
+    commit: 290
+  last360d:
+    since: 2026-01-07
+    release: 57
+    mergedPR: 692
+    openPR: 0
+    closedIssue: 333
+    openIssue: 12
+    commit: 808
+  last720d:
+    since: 2025-01-12
+    release: 57
+    mergedPR: 692
+    openPR: 0
+    closedIssue: 333
+    openIssue: 12
+    commit: 826
+total:
+  release: 57
+  mergedPR: 692
+  openPR: 0
+  closedIssue: 333
+  openIssue: 12
+  commit: 826
+---
+path: /home/runner/.x-repo/github.com/johnsideserf/siggy
+collectedAt: 2027-01-02T05:03:26Z
+loc:
+  Rust:
+    code: 97806
+    comments: 4283
+    blanks: 8618
+    files: 150
+  Python:
+    code: 4923
+    comments: 114
+    blanks: 776
+    files: 17
+  Css:
+    code: 1169
+    comments: 144
+    blanks: 202
+    files: 1
+  JavaScript:
+    code: 626
+    comments: 117
+    blanks: 78
+    files: 2
+  Sh:
+    code: 422
+    comments: 176
+    blanks: 75
+    files: 8
+  Toml:
+    code: 196
+    comments: 109
+    blanks: 31
+    files: 6
+  PowerShell:
+    code: 104
+    comments: 6
+    blanks: 19
+    files: 1
+  Handlebars:
+    code: 23
+    comments: 0
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 13665
+    blanks: 4160
+    files: 64
+  Text:
+    code: 0
+    comments: 75
+    blanks: 18
+    files: 1
+total:
+  code: 107738
+  comments: 27873
+  blanks: 14511
+  files: 252
+---
+
+---
